@@ -1,8 +1,8 @@
 {
-  "name": "wacrm",
+  "name": "cruisegoa",
   "version": "0.8.2",
   "private": true,
-  "description": "Self-hostable CRM template for WhatsApp built on Next.js and Supabase — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.",
+  "description": "CruiseGoa — Goa vessel booking CRM for WhatsApp, built on Next.js and Supabase, forked from the wacrm template.",
   "license": "MIT",
   "author": "Arnas Donauskas",
   "homepage": "https://github.com/ArnasDon/wacrm",
